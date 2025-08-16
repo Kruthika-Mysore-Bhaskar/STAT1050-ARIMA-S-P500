@@ -1,0 +1,14 @@
+# R / general
+.Rhistory
+.Rproj.user/
+.RData
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+
+# Data (avoid large/raw)
+data/
+*.parquet
+*.feather
+*.zip

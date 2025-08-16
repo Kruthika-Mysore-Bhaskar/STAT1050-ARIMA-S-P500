@@ -1,0 +1,9 @@
+# R packages used for the STAT1050 ARIMA analysis
+forecast
+tseries
+urca
+zoo
+xts
+ggplot2
+readr
+lubridate
